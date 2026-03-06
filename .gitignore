@@ -1,0 +1,75 @@
+# ─────────────────────────────────────────────────────────────────────────────
+# 1. ENVIRONMENT & SECRETS (CRITICAL)
+# ─────────────────────────────────────────────────────────────────────────────
+.env
+.env.*
+*.pem
+
+# ─────────────────────────────────────────────────────────────────────────────
+# 2. VECTOR DATABASES & CACHED DATA
+# ─────────────────────────────────────────────────────────────────────────────
+# Ignore the ChromaDB persistence directory
+chroma_db/
+
+# Ignore the BM25 keyword index pickle file
+bm25_index.pkl
+
+# Ignore the parsed markdown cache from LlamaCloud
+parsed_pages.json
+
+# Ignore the folder where PyMuPDF isolates single PDF pages
+isolated_pages/
+
+# (Optional) Ignore the raw PDF if it's too large for GitHub (>100MB)
+# State-of-the-Cyber-Security-Sector-in-Ireland-2022-Report.pdf
+
+# ─────────────────────────────────────────────────────────────────────────────
+# 3. PYTHON & VIRTUAL ENVIRONMENTS
+# ─────────────────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+venv/
+.venv/
+env/
+.env_venv/
+env.bak/
+venv.bak/
+
+# ─────────────────────────────────────────────────────────────────────────────
+# 4. OS & IDE SPECIFIC
+# ─────────────────────────────────────────────────────────────────────────────
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# VS Code / PyCharm
+.vscode/
+.idea/
+*.swp
+*.swo

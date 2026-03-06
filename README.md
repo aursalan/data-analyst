@@ -113,3 +113,8 @@ This observability layer automatically logs:
 - Exact tool inputs (e.g., the dynamically generated Python code).
 - Token usage and context window consumption.
 - Step-by-step latency.
+
+Observability for test cases: 
+- Test 1: https://smith.langchain.com/public/4a949852-60a8-4413-93ae-85d08e6a58d2/r
+- Test 2: https://smith.langchain.com/public/1d6f945f-d6eb-4032-a7de-902a81d883f9/r
+- Test 3: https://smith.langchain.com/public/f9c671a5-89cb-4fb3-abc1-e54fc5c9ab69/r
